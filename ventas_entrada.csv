@@ -1,0 +1,8 @@
+id,categoria,monto,estado
+1,Electrónica,1250.50,completado
+2,Hogar,340.00,completado
+3,Electrónica,899.99,pendiente
+4,Oficina,-50.00,completado
+5,Hogar,abc,completado
+6,,120.00,completado
+7,Oficina,450.75,completado

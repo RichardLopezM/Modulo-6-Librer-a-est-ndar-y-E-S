@@ -1,0 +1,44 @@
+{
+  "generado_en": "2026-12-07T17:14:16",
+  "resumen_ingesta": {
+    "registros_validos": 4,
+    "filas_descartadas": 3,
+    "ventas_completadas": 3,
+    "ventas_no_completadas": 1
+  },
+  "metricas_financieras": {
+    "ingreso_total_completado": 2041.25,
+    "ticket_promedio": 680.42,
+    "desglose_por_categoria": {
+      "Electrónica": 1250.5,
+      "Hogar": 340.0,
+      "Oficina": 450.75
+    }
+  },
+  "detalle_ventas_validas": [
+    {
+      "id_venta": 1,
+      "categoria": "Electrónica",
+      "monto": 1250.5,
+      "estado": "completado"
+    },
+    {
+      "id_venta": 2,
+      "categoria": "Hogar",
+      "monto": 340.0,
+      "estado": "completado"
+    },
+    {
+      "id_venta": 3,
+      "categoria": "Electrónica",
+      "monto": 899.99,
+      "estado": "pendiente"
+    },
+    {
+      "id_venta": 7,
+      "categoria": "Oficina",
+      "monto": 450.75,
+      "estado": "completado"
+    }
+  ]
+}

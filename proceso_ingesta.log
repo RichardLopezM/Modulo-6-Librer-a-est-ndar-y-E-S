@@ -1,0 +1,14 @@
+2026-12-07 17:14:16 | INFO     | ingesta_csv | Iniciando ingesta desde 'ventas_entrada.csv'
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #2: {'id': '1', 'categoria': 'Electrónica', 'monto': '1250.50', 'estado': 'completado'}
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #3: {'id': '2', 'categoria': 'Hogar', 'monto': '340.00', 'estado': 'completado'}
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #4: {'id': '3', 'categoria': 'Electrónica', 'monto': '899.99', 'estado': 'pendiente'}
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #5: {'id': '4', 'categoria': 'Oficina', 'monto': '-50.00', 'estado': 'completado'}
+2026-12-07 17:14:16 | WARNING  | ingesta_csv | Fila #5 omitida por datos inválidos: Monto no positivo (-50.00)
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #6: {'id': '5', 'categoria': 'Hogar', 'monto': 'abc', 'estado': 'completado'}
+2026-12-07 17:14:16 | WARNING  | ingesta_csv | Fila #6 omitida por datos inválidos: [<class 'decimal.ConversionSyntax'>]
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #7: {'id': '6', 'categoria': '', 'monto': '120.00', 'estado': 'completado'}
+2026-12-07 17:14:16 | WARNING  | ingesta_csv | Fila #7 omitida por datos inválidos: Campos obligatorios vacíos
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Analizando fila #8: {'id': '7', 'categoria': 'Oficina', 'monto': '450.75', 'estado': 'completado'}
+2026-12-07 17:14:16 | INFO     | ingesta_csv | Ingesta finalizada: 4 registros válidos, 3 filas descartadas.
+2026-12-07 17:14:16 | DEBUG    | ingesta_csv | Calculando métricas sobre 4 registros válidos
+2026-12-07 17:14:16 | INFO     | ingesta_csv | Reporte exportado exitosamente a 'reporte_metricas.json'
